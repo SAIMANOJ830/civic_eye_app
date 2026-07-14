@@ -1,0 +1,12 @@
+path: ../dataset # Set to /content/dataset if using Google Colab
+train: images/train
+val: images/valid
+test: images/test
+
+# 5 Target Classes
+names:
+  0: pothole
+  1: road_damage
+  2: garbage
+  3: open_drain
+  4: waterlogging

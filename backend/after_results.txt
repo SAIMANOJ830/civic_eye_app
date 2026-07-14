@@ -1,0 +1,7 @@
+dry_pothole.jpg: pothole | Analysis completed successfully | Sev: 45
+water_pothole.jpg: pothole | Analysis completed successfully | Sev: 45
+clean_road.jpg: road_damage | Analysis completed successfully | Sev: 27
+open_drain.jpg: drainage_blockage | Analysis completed successfully | Sev: 40
+waterlogging.jpg: waterlogging | Analysis completed successfully | Sev: 79
+garbage.jpg: garbage | Analysis completed successfully | Sev: 30
+broken_streetlight.jpg: broken_streetlight | Analysis completed successfully | Sev: 30

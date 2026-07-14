@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Backup and temporary cleanup files
+project_cleanup_backup/
+*.zip
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Databases
+*.db
+*.sqlite3
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
